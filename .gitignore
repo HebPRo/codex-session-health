@@ -1,0 +1,25 @@
+# 私有进度和交接文件。合并到已有项目之前先检查是否与团队约定冲突。
+.codex-session-private/
+进度.md
+handoff.md
+# 仅本仓库的公开交接规则需要此例外，合并到其他项目时请省略下一行。
+!/rules/handoff.md
+
+# 本地 Codex 数据、凭据及诊断记录
+.codex/
+.env
+.env.*
+auth.json
+config.toml
+*.jsonl
+*.jsonl.zst
+*.sqlite
+*.sqlite-*
+*.log
+
+# 编辑器、缓存与系统杂项
+*.bak
+*.bak-*
+__pycache__/
+*.py[cod]
+.DS_Store
